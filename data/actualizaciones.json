@@ -5,7 +5,7 @@
    "dato": "Desahucios (lanzamientos practicados)",
    "fuente": "CGPJ",
    "url": "https://www.poderjudicial.es/cgpj/es/Temas/Estadistica-Judicial/Estadistica-por-temas/Datos-penales--civiles-y-laborales/Civil-y-laboral/Efecto-de-la-Crisis-en-los-organos-judiciales",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "2T 2026",
    "key": "20262",
    "since": "2026-10-16"
@@ -14,70 +14,77 @@
    "dato": "Sueldo trimestral por comunidad (ETCL)",
    "fuente": "INE",
    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=6061",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "2T 2026",
    "key": "202620",
-   "since": "2026-09-27"
+   "since": "2026-09-27",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "ine_eaes": {
    "dato": "Salario anual medio y mediano (EAES)",
    "fuente": "INE",
    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=28191",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "2024",
    "key": "202428",
-   "since": "2026-09-27"
+   "since": "2026-09-27",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "ine_ipv": {
    "dato": "Índice de precios de vivienda (IPV)",
    "fuente": "INE",
    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=80270",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "3T 2026",
    "key": "202621",
-   "since": "2026-12-04"
+   "since": "2026-12-04",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "ine_etdp": {
    "dato": "Compraventas de vivienda (ETDP)",
    "fuente": "INE",
    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=6150",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "septiembre 2026",
    "key": "202609",
-   "since": "2026-11-17"
+   "since": "2026-11-17",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "ine_ecv": {
    "dato": "Renta por hogar (ECV)",
    "fuente": "INE",
    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=49145",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "2025",
    "key": "202528",
-   "since": "2026-09-27"
+   "since": "2026-09-27",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "ine_ipva": {
    "dato": "Índice de precios de alquiler (IPVA)",
    "fuente": "INE",
    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=59056",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "2024",
    "key": "202428",
-   "since": "2026-09-27"
+   "since": "2026-09-27",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "ine_poblacion": {
    "dato": "Población por comunidad",
    "fuente": "INE",
    "url": "https://www.ine.es/jaxiT3/Tabla.htm?t=56940",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "1 de enero de 2026",
    "key": "202619",
-   "since": "2026-11-25"
+   "since": "2026-11-25",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "mivau_tasado": {
    "dato": "Valor tasado de la vivienda libre",
    "fuente": "Ministerio de Vivienda",
    "url": "https://apps.fomento.gob.es/boletinonline2/sedal/35101000.XLS",
-   "checked_at": "2026-12-08T18:10:05Z",
+   "checked_at": "2026-12-09T20:44:20Z",
    "label": "contenido 3f88ee40",
    "since": "2026-11-22",
    "key": "c3ee87a60412c341",
@@ -234,5 +241,5 @@
   "cal-mivau_valor_tasado-2026-11-19",
   "cal-mivau_vivienda_libre-2026-10-08"
  ],
- "checked_at": "2026-12-08T18:10:05Z"
+ "checked_at": "2026-12-09T20:44:20Z"
 }
